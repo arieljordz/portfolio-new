@@ -1,216 +1,171 @@
-import { Button } from "@/components/ui/button";
-import { ExternalLink, Github, Code2 } from "lucide-react";
+import { useMemo, useState } from "react";
+import { ArrowUpRight, Github, Lock, Sparkles } from "lucide-react";
+import { projects, type Project, type ProjectCategory } from "@/data/portfolio";
+import { SectionHeading } from "@/components/shared";
+import { cn } from "@/lib/utils";
+
+const filters: ("All" | ProjectCategory)[] = ["All", "Full-Stack", "Frontend", ".NET", "Tools"];
+
+const ProjectLinks = ({ project, compact = false }: { project: Project; compact?: boolean }) => {
+  if (!project.githubUrl && !project.liveUrl) {
+    return (
+      <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+        <Lock className="h-3.5 w-3.5" /> Source not public
+      </span>
+    );
+  }
+  return (
+    <div className="flex flex-wrap gap-2">
+      {project.liveUrl && (
+        <a
+          href={project.liveUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={cn("btn-primary", compact ? "!px-3.5 !py-2 !text-xs" : "!px-4 !py-2.5")}
+        >
+          Live demo <ArrowUpRight className="h-4 w-4" />
+        </a>
+      )}
+      {project.githubUrl && (
+        <a
+          href={project.githubUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={cn("btn-outline", compact ? "!px-3.5 !py-2 !text-xs" : "!px-4 !py-2.5")}
+        >
+          <Github className="h-4 w-4" /> Code
+        </a>
+      )}
+    </div>
+  );
+};
+
+const FeaturedCard = ({ project, index }: { project: Project; index: number }) => (
+  <article className="surface surface-hover animate-enter flex h-full flex-col p-6 md:p-8" style={{ animationDelay: `${index * 70}ms` }}>
+    <div className="mb-4 flex items-center justify-between gap-3">
+      <span className="inline-flex items-center gap-1.5 font-mono text-xs text-primary">
+        <Sparkles className="h-3.5 w-3.5" /> Featured · {project.year}
+      </span>
+      <span className="font-mono text-xs text-muted-foreground">{project.category}</span>
+    </div>
+    <h3 className="mb-3 text-2xl font-semibold">{project.name}</h3>
+    <p className="mb-5 leading-relaxed text-muted-foreground">{project.description}</p>
+
+    {project.highlights.length > 0 && (
+      <ul className="mb-6 space-y-2 border-l border-primary/30 pl-4">
+        {project.highlights.map((h) => (
+          <li key={h} className="text-sm text-foreground/85">
+            {h}
+          </li>
+        ))}
+      </ul>
+    )}
+
+    <div className="mb-6 flex flex-wrap gap-1.5">
+      {project.technologies.map((tech) => (
+        <span key={tech} className="chip">
+          {tech}
+        </span>
+      ))}
+    </div>
+
+    <div className="mt-auto">
+      <ProjectLinks project={project} />
+    </div>
+  </article>
+);
+
+const CompactCard = ({ project, index }: { project: Project; index: number }) => (
+  <article className="surface surface-hover animate-enter flex h-full flex-col p-6" style={{ animationDelay: `${index * 50}ms` }}>
+    <div className="mb-3 flex items-center justify-between gap-3">
+      <span className="font-mono text-xs text-muted-foreground">
+        {project.category} · {project.year}
+      </span>
+      {project.status && (
+        <span className="rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 text-[11px] font-medium text-accent">
+          {project.status}
+        </span>
+      )}
+    </div>
+    <h3 className="mb-2 text-lg font-semibold">{project.name}</h3>
+    <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{project.description}</p>
+    <div className="mb-5 flex flex-wrap gap-1.5">
+      {project.technologies.map((tech) => (
+        <span key={tech} className="chip">
+          {tech}
+        </span>
+      ))}
+    </div>
+    <div className="mt-auto">
+      <ProjectLinks project={project} compact />
+    </div>
+  </article>
+);
 
 const ProjectsSection = () => {
-  // Placeholder projects - these can be dynamically loaded from GitHub API later
-  const projects = [
-    {
-      id: 1,
-      name: "Visitor Management System",
-      description:
-        "A full-stack system for managing visitor check-ins, check-outs, and records. Built with React, Node.js, Express, and MongoDB, it includes image uploads, real-time updates via Socket.io, and an admin dashboard for monitoring activity.",
-      technologies: ["React", "Node.js", "Express.js", "MongoDB", "Socket.io"],
-      githubUrl: "https://github.com/arieljordz/visitor-management-system",
-      liveUrl: "https://visitor-management-system-six.vercel.app/",
-      featured: true,
-    },
-    {
-      id: 2,
-      name: "Online Betting App",
-      description:
-        "A real-time online betting platform with match management, live odds calculation, user authentication, and balance tracking. Features include deposits, withdrawals, and WebSocket-powered updates for an engaging user experience.",
-      technologies: ["React", "Node.js", "Express.js", "MongoDB", "Socket.io"],
-      githubUrl: "https://github.com/arieljordz/kukuysXbet",
-      liveUrl: "https://kukuysxbet.vercel.app/",
-      featured: true,
-    },
-    {
-      id: 3,
-      name: "Inventory Management System",
-      description:
-        "A full-stack inventory system that manages products, stock levels, and inventory movements. Includes product CRUD operations, search, pagination, and reporting with React frontend and MongoDB backend.",
-      technologies: ["React", "Node.js", "Express.js", "MongoDB"],
-      githubUrl: "https://github.com/arieljordz/inventory-system",
-      liveUrl: "https://inventory-system-brown.vercel.app/",
-      featured: true,
-    },
-    {
-      id: 4,
-      name: "Race Gaming App",
-      description:
-        "A browser-based racing game built with JavaScript, HTML, CSS, and Bootstrap. Utilizes local storage for saving progress and provides an interactive, responsive gaming experience.",
-      technologies: ["HTML", "Local Storage", "Bootstrap", "JavaScript"],
-      githubUrl: "https://github.com/arieljordz/KukuysRace",
-      liveUrl: "https://kukuys-race.vercel.app/",
-      featured: true,
-    },
-    {
-      id: 5,
-      name: "YouTube Queuing App",
-      description:
-        "A web application that allows users to create and manage a queue of YouTube videos for seamless group or personal playback. Built with React, Node.js, Express, and MongoDB, featuring real-time updates and an intuitive interface.",
-      technologies: ["React", "Node.js", "Express.js", "MongoDB"],
-      githubUrl: "https://github.com/arieljordz/YT_QUEUE_APP",
-      liveUrl: "https://youtube-queueing-app.vercel.app/",
-      featured: false,
-    },
-    {
-      id: 6,
-      name: "Password Manager Extension",
-      description:
-        "A browser extension for securely storing, generating, and managing passwords. Implements local storage encryption and provides a clean interface for quick access to credentials.",
-      technologies: ["HTML", "CSS", "JavaScript", "Local Storage"],
-      githubUrl: "https://github.com/arieljordz/PasswordManagerExtension",
-      liveUrl: "https://PasswordManagerExtension.app/",
-      featured: false,
-    },
-  ];
+  const [filter, setFilter] = useState<(typeof filters)[number]>("All");
 
-  const featuredProjects = projects.filter((project) => project.featured);
-  const otherProjects = projects.filter((project) => !project.featured);
+  const visible = useMemo(
+    () => (filter === "All" ? projects : projects.filter((p) => p.category === filter)),
+    [filter]
+  );
+  const featured = visible.filter((p) => p.featured);
+  const others = visible.filter((p) => !p.featured);
 
   return (
-    <section id="projects" className="py-20 px-6">
-      <div className="container mx-auto max-w-6xl">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 hero-gradient">
-            Featured Projects
-          </h2>
-          <p className="text-muted-foreground text-lg">
-            Some of my recent work and contributions
-          </p>
+    <section id="projects" className="py-24 md:py-32">
+      <div className="container px-4 sm:px-6">
+        <SectionHeading
+          index="04"
+          eyebrow="Projects"
+          title="Selected work."
+          description="Products I've designed, built and deployed — from real-time apps to business systems and desktop tools."
+        />
+
+        <div className="reveal mb-10 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Filter projects">
+          {filters.map((f) => {
+            const count = f === "All" ? projects.length : projects.filter((p) => p.category === f).length;
+            return (
+              <button
+                key={f}
+                type="button"
+                role="tab"
+                aria-selected={filter === f}
+                onClick={() => setFilter(f)}
+                className={cn(
+                  "flex-shrink-0 rounded-full border px-4 py-2 text-sm transition-colors",
+                  filter === f
+                    ? "border-primary bg-primary text-primary-foreground"
+                    : "border-border text-muted-foreground hover:border-primary/50 hover:text-foreground"
+                )}
+              >
+                {f} <span className="ml-1 font-mono text-xs opacity-70">{count}</span>
+              </button>
+            );
+          })}
         </div>
 
-        {/* Featured Projects */}
-        <div className="grid lg:grid-cols-2 gap-8 mb-16">
-          {featuredProjects.map((project, index) => (
-            <div
-              key={project.id}
-              className="animate-slide-up"
-              style={{ animationDelay: `${index * 0.2}s` }}
-            >
-              <div className="portfolio-card h-full">
-                <div className="flex items-center justify-between mb-4">
-                  <h3 className="text-xl font-semibold accent-gradient">
-                    {project.name}
-                  </h3>
-                  <Code2 className="h-5 w-5 text-muted-foreground" />
-                </div>
+        {featured.length > 0 && (
+          <div key={`f-${filter}`} className="mb-6 grid gap-6 lg:grid-cols-2">
+            {featured.map((project, i) => (
+              <FeaturedCard key={project.name} project={project} index={i} />
+            ))}
+          </div>
+        )}
 
-                <p className="text-muted-foreground mb-4 leading-relaxed">
-                  {project.description}
-                </p>
+        {others.length > 0 && (
+          <div key={`o-${filter}`} className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {others.map((project, i) => (
+              <CompactCard key={project.name} project={project} index={i} />
+            ))}
+          </div>
+        )}
 
-                <div className="flex flex-wrap gap-2 mb-6">
-                  {project.technologies.map((tech) => (
-                    <span key={tech} className="skill-badge text-xs">
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-
-                <div className="flex gap-3 mt-auto">
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    className="btn-ghost flex-1"
-                    asChild
-                  >
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <Github className="h-4 w-4 mr-2" />
-                      Code
-                    </a>
-                  </Button>
-
-                  <Button size="sm" className="btn-hero flex-1" asChild>
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <ExternalLink className="h-4 w-4 mr-2" />
-                      Live Demo
-                    </a>
-                  </Button>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Other Projects */}
-        <div className="text-center mb-8">
-          <h3 className="text-2xl font-semibold accent-gradient">
-            Other Projects
-          </h3>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-6">
-          {otherProjects.map((project, index) => (
-            <div
-              key={project.id}
-              className="animate-fade-in"
-              style={{ animationDelay: `${(index + 2) * 0.1}s` }}
-            >
-              <div className="portfolio-card">
-                <div className="flex items-center justify-between mb-3">
-                  <h4 className="text-lg font-semibold">{project.name}</h4>
-                  <div className="flex gap-2">
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-muted-foreground hover:text-primary transition-colors"
-                    >
-                      <Github className="h-4 w-4" />
-                    </a>
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-muted-foreground hover:text-accent transition-colors"
-                    >
-                      <ExternalLink className="h-4 w-4" />
-                    </a>
-                  </div>
-                </div>
-
-                <p className="text-muted-foreground text-sm mb-3">
-                  {project.description}
-                </p>
-
-                <div className="flex flex-wrap gap-1">
-                  {project.technologies.map((tech) => (
-                    <span key={tech} className="skill-badge text-xs">
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* GitHub CTA */}
-        <div className="text-center mt-12 animate-fade-in delay-500">
-          <p className="text-muted-foreground mb-4">
-            Want to see more? Check out my GitHub for additional projects and
-            contributions.
-          </p>
-          <Button variant="outline" className="btn-ghost" asChild>
-            <a
-              href="https://github.com/arieljordz"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Github className="h-4 w-4 mr-2" />
-              View All Repositories
-            </a>
-          </Button>
+        <div className="reveal mt-14 flex flex-col items-center gap-4 text-center">
+          <p className="text-muted-foreground">More experiments and source code live on GitHub.</p>
+          <a href="https://github.com/arieljordz" target="_blank" rel="noopener noreferrer" className="btn-outline">
+            <Github className="h-4 w-4" /> View all repositories
+          </a>
         </div>
       </div>
     </section>

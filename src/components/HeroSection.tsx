@@ -1,119 +1,101 @@
-import { Button } from "@/components/ui/button";
-import {
-  ArrowDown,
-  Github,
-  Linkedin,
-  Mail,
-  Facebook,
-  Instagram,
-  Youtube,
-} from "lucide-react";
+import { ArrowDown, ArrowRight, MapPin } from "lucide-react";
+import { profile, stats } from "@/data/portfolio";
+import { SocialLinks } from "@/components/shared";
+
+const codeLines: { k: string; v: string }[] = [
+  { k: "role", v: `"Full-Stack Engineer"` },
+  { k: "frontend", v: `["React", "TypeScript", "Tailwind"]` },
+  { k: "backend", v: `["Node.js", "Express", "ASP.NET Core"]` },
+  { k: "data", v: `["MongoDB", "SQL Server", "MySQL"]` },
+  { k: "shipping", v: `["Vercel", "Render", "Atlas"]` },
+  { k: "openToWork", v: "true" },
+];
 
 const HeroSection = () => {
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    element?.scrollIntoView({ behavior: "smooth" });
-  };
-
   return (
-    <section
-      id="home"
-      className="min-h-screen flex items-center justify-center px-6 pt-20"
-    >
-      <div className="container mx-auto text-center">
-        <div className="animate-fade-in">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6">
-            <span className="hero-gradient">Ariel P. Sueño</span>
+    <section id="home" className="relative flex min-h-[100svh] items-center pt-24 pb-16">
+      <div className="container grid items-center gap-14 px-4 sm:px-6 lg:grid-cols-[1.15fr_0.85fr]">
+        <div>
+          {profile.available && (
+            <div className="animate-enter mb-6 inline-flex items-center gap-2.5 rounded-full border border-primary/30 bg-primary/10 px-3.5 py-1.5 text-xs font-medium text-primary">
+              <span className="pulse-dot" />
+              Available for freelance & full-time roles
+            </div>
+          )}
+
+          <h1 className="animate-enter text-4xl font-bold leading-[1.05] sm:text-6xl lg:text-7xl" style={{ animationDelay: "80ms" }}>
+            Hi, I'm {profile.shortName}.
+            <br />
+            <span className="text-gradient">I build for the web.</span>
           </h1>
-          <p className="text-2xl md:text-3xl text-muted-foreground mb-4 animate-fade-in delay-200">
-            Full-Stack Web Developer
+
+          <p className="animate-enter mt-6 max-w-xl text-base text-muted-foreground sm:text-lg" style={{ animationDelay: "160ms" }}>
+            {profile.role} — {profile.tagline}
           </p>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 animate-fade-in delay-300">
-            Crafting modern, scalable web applications with expertise in both
-            <span className="accent-gradient font-semibold"> frontend </span>
-            and
-            <span className="accent-gradient font-semibold"> backend </span>
-            technologies. Let's build something amazing together.
+
+          <p className="animate-enter mt-4 flex items-center gap-2 text-sm text-muted-foreground" style={{ animationDelay: "200ms" }}>
+            <MapPin className="h-4 w-4 text-primary" /> {profile.location}
           </p>
+
+          <div className="animate-enter mt-8 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "260ms" }}>
+            <a href="#projects" className="btn-primary">
+              View my work <ArrowRight className="h-4 w-4" />
+            </a>
+            <a href="#contact" className="btn-outline">
+              Let's talk
+            </a>
+          </div>
+
+          <SocialLinks className="animate-enter mt-8" />
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12 animate-slide-up delay-400">
-          <Button
-            className="btn-hero"
-            onClick={() => scrollToSection("contact")}
-          >
-            Get In Touch
-            <Mail className="ml-2 h-4 w-4" />
-          </Button>
+        {/* Code card */}
+        <div className="animate-enter hidden sm:block" style={{ animationDelay: "320ms" }}>
+          <div className="surface overflow-hidden">
+            <div className="flex items-center gap-2 border-b border-border px-4 py-3">
+              <span className="h-3 w-3 rounded-full bg-[#ff5f57]" />
+              <span className="h-3 w-3 rounded-full bg-[#febc2e]" />
+              <span className="h-3 w-3 rounded-full bg-[#28c840]" />
+              <span className="ml-3 font-mono text-xs text-muted-foreground">ariel.ts</span>
+            </div>
+            <pre className="overflow-x-auto p-5 font-mono text-[13px] leading-7">
+              <code>
+                <span className="text-accent">const</span> <span className="text-foreground">developer</span>{" "}
+                <span className="text-muted-foreground">=</span> {"{"}
+                {"\n"}
+                {codeLines.map((line) => (
+                  <span key={line.k}>
+                    {"  "}
+                    <span className="text-primary">{line.k}</span>
+                    <span className="text-muted-foreground">: </span>
+                    <span className="text-foreground/85">{line.v}</span>
+                    <span className="text-muted-foreground">,</span>
+                    {"\n"}
+                  </span>
+                ))}
+                {"}"};
+              </code>
+            </pre>
+          </div>
 
-          <Button
-            variant="outline"
-            className="btn-ghost"
-            onClick={() => scrollToSection("projects")}
-          >
-            View Projects
-            <Github className="ml-2 h-4 w-4" />
-          </Button>
-        </div>
-
-        <div className="flex justify-center space-x-6 mb-12 animate-fade-in delay-500">
-          <a
-            href="https://github.com/arieljordz"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors duration-300"
-          >
-            <Github className="h-6 w-6" />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/arieljordz"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors duration-300"
-          >
-            <Linkedin className="h-6 w-6" />
-          </a>
-          <a
-            href="mailto:arieljordz@gmail.com"
-            className="text-muted-foreground hover:text-primary transition-colors duration-300"
-          >
-            <Mail className="h-6 w-6" />
-          </a>
-          <a
-            href="https://facebook.com/arieljordz"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors"
-          >
-            <Facebook className="h-6 w-6" />
-          </a>
-          <a
-            href="https://instagram.com/arieljordz"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors"
-          >
-            <Instagram className="h-6 w-6" />
-          </a>
-          <a
-            href="https://youtube.com/@arieljordz"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors"
-          >
-            <Youtube className="h-6 w-6" />
-          </a>
-        </div>
-
-        <div className="animate-bounce">
-          <button
-            onClick={() => scrollToSection("about")}
-            className="text-muted-foreground hover:text-primary transition-colors duration-300"
-          >
-            <ArrowDown className="h-6 w-6 mx-auto" />
-          </button>
+          <dl className="mt-4 grid grid-cols-2 gap-3">
+            {stats.map((stat) => (
+              <div key={stat.label} className="surface px-4 py-3">
+                <dt className="text-xs text-muted-foreground">{stat.label}</dt>
+                <dd className="font-display text-2xl font-bold text-foreground">{stat.value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </div>
+
+      <a
+        href="#about"
+        aria-label="Scroll to about"
+        className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 animate-bounce text-muted-foreground transition-colors hover:text-primary md:block"
+      >
+        <ArrowDown className="h-5 w-5" />
+      </a>
     </section>
   );
 };
