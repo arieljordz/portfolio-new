@@ -227,18 +227,34 @@ export const projects: Project[] = [
     featured: true,    
     status: "Staging",
     description:
-      "A full-featured single-store e-commerce platform designed for the Philippine market, featuring customer shopping, product variant management, secure checkout, and a comprehensive admin dashboard for managing store operations.",
+      "A single-store e-commerce platform for managing online shopping, product inventory, customer orders and payments, with an admin dashboard for managing store operations.",
     highlights: [
-      "Product catalog with size, color and custom variants, SKU-level inventory tracking, cart and wishlist management",
-      "Checkout with Cash on Delivery (COD) and GCash/Maya payments through PayMongo integration",
-      "Admin dashboard for managing products, orders, inventory, vouchers, customer reviews and fulfillment",
-      "Order tracking, manual shipping fee configuration and admin-managed order processing",
-      "Progressive Web App (PWA) support with installable experience and light/dark themes",
-      "Input validation and automated testing using Zod, Vitest and Supertest",
+      "Product catalog with size, color and custom variants, SKU-level inventory tracking",
+      "Shopping cart, wishlist and checkout with COD and GCash/Maya via PayMongo",
+      "Admin management for products, orders, inventory, vouchers and customer reviews",
+      "Manual shipping fee configuration and admin-managed order fulfillment",
+      // "Installable PWA with light/dark themes and responsive design",
       ],
     technologies: ["React", "React Query", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Zod", "PayMongo", "Vitest", "Supertest"],
     githubUrl: "https://github.com/arieljordz/e-commerce-app",
     liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
+  },
+  {
+    name: "Inventory & Sales System",
+    year: "2025 — 2026",
+    category: "Full-Stack",
+    featured: true,
+    description:
+      "An inventory, sales and profit platform for an online seller on Shopee, Lazada and TikTok Shop — my largest project, actively developed since 2025.",
+    highlights: [
+      "Imports marketplace orders, sales and returns, plus walk-in sales and freebies",
+      "Stock movements, price adjustments, commission rates and cost & profit reports with Excel/PDF export",
+      "Admin backups with restore, live progress and ZIP download, plus data cleanup tools",
+      "Optimized MongoDB aggregations and indexes; audit logs, role-based access and feature flags",
+    ],
+    technologies: ["React", "Node.js", "Express", "MongoDB", "Chart.js", "ExcelJS", "jsPDF", "PWA"],
+    githubUrl: "https://github.com/arieljordz/inventory-system",
+    liveUrl: "https://inventory-system-brown.vercel.app/",
   },
   {
     name: "Gym Membership System",
@@ -258,22 +274,6 @@ export const projects: Project[] = [
     liveUrl: "https://gym-membership-system-delta.vercel.app/",
   },
   {
-    name: "YouTube Queue App",
-    year: "2025 — 2026",
-    category: "Full-Stack",
-    featured: true,
-    description:
-      "A shared video queue for parties and groups — guests join by QR code and add songs while one screen plays them in order.",
-    highlights: [
-      "Drag-and-drop queue reordering",
-      "QR code join flow for guests on their phones",
-      "Installable PWA with embedded YouTube player",
-    ],
-    technologies: ["React", "Node.js", "MongoDB", "PWA", "Bootstrap"],
-    githubUrl: "https://github.com/arieljordz/YT_QUEUE_APP",
-    liveUrl: "https://youtube-queueing-app.vercel.app/",
-  },
-  {
     name: "Visitor Management Pro",
     year: "2025",
     category: "Full-Stack",
@@ -290,6 +290,22 @@ export const projects: Project[] = [
     liveUrl: "https://visitor-management-pro.vercel.app/",
   },
   {
+    name: "YouTube Queue App",
+    year: "2025 — 2026",
+    category: "Full-Stack",
+    // featured: true,
+    description:
+      "A shared video queue for parties and groups — guests join by QR code and add songs while one screen plays them in order.",
+    highlights: [
+      "Drag-and-drop queue reordering",
+      "QR code join flow for guests on their phones",
+      "Installable PWA with embedded YouTube player",
+    ],
+    technologies: ["React", "Node.js", "MongoDB", "PWA", "Bootstrap"],
+    githubUrl: "https://github.com/arieljordz/YT_QUEUE_APP",
+    liveUrl: "https://youtube-queueing-app.vercel.app/",
+  },
+  {
     name: "Online Betting Platform",
     year: "2025",
     category: "Full-Stack",
@@ -303,23 +319,6 @@ export const projects: Project[] = [
     technologies: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "Cloudinary"],
     githubUrl: "https://github.com/arieljordz/kukuysXbet",
     liveUrl: "https://kukuysxbet.vercel.app/",
-  },
-  {
-    name: "Inventory & Sales System",
-    year: "2025 — 2026",
-    category: "Full-Stack",
-    featured: true,
-    description:
-      "An inventory, sales and profit platform for an online seller on Shopee, Lazada and TikTok Shop — my largest project, actively developed since 2025.",
-    highlights: [
-      "Imports marketplace orders, sales and returns, plus walk-in sales and freebies",
-      "Stock movements, price adjustments, commission rates and cost & profit reports with Excel/PDF export",
-      "Admin backups with restore, live progress and ZIP download, plus data cleanup tools",
-      "Optimized MongoDB aggregations and indexes; audit logs, role-based access and feature flags",
-    ],
-    technologies: ["React", "Node.js", "Express", "MongoDB", "Chart.js", "ExcelJS", "jsPDF", "PWA"],
-    githubUrl: "https://github.com/arieljordz/inventory-system",
-    liveUrl: "https://inventory-system-brown.vercel.app/",
   },
   {
     name: "Visitor Management System",
