@@ -10,7 +10,7 @@ const SkillsSection = () => {
           index="03"
           eyebrow="Stack & Tools"
           title="What I build with."
-          description="Languages, frameworks and tools I use day to day — every one of them used in a project below."
+          description="Languages, frameworks, cloud services and tools I've used across 10+ years of professional work and personal projects."
         />
 
         <div className="grid gap-4 md:grid-cols-2">

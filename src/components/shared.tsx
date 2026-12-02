@@ -1,5 +1,6 @@
 import {
   Cloud,
+  Code2,
   Database,
   Facebook,
   Github,
@@ -20,6 +21,7 @@ export const iconMap: Record<string, LucideIcon> = {
   facebook: Facebook,
   instagram: Instagram,
   youtube: Youtube,
+  code: Code2,
   layout: LayoutTemplate,
   server: Server,
   database: Database,

@@ -57,7 +57,7 @@ export const focusAreas = [
   {
     title: "Real-time & Cloud",
     icon: "cloud",
-    text: "Socket.io live updates, Cloudinary media, and deployments on Vercel, Render and MongoDB Atlas.",
+    text: "AWS and Azure services, third-party integrations like Salesforce and ShipStation, Socket.io live updates, and deployments on Vercel and Render.",
   },
 ];
 
@@ -143,19 +143,29 @@ export const education = {
 
 export const skillGroups = [
   {
-    title: "Frontend",
-    icon: "layout",
-    items: ["React", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "shadcn/ui", "Angular"],
+    title: "Languages",
+    icon: "code",
+    items: ["C#", "VB.NET", "T-SQL", "JavaScript", "TypeScript", "HTML5", "CSS3"],
   },
   {
-    title: "Backend",
+    title: "Frontend",
+    icon: "layout",
+    items: ["React 19", "Angular 19/20", "AngularJS", "Redux", "Vite", "Tailwind CSS", "Bootstrap", "shadcn/ui", "DevExpress", "Ext.NET / ExtJS", "AjaxControlToolkit"],
+  },
+  {
+    title: "Backend & .NET",
     icon: "server",
-    items: ["Node.js", "Express", "C#", "ASP.NET Core", "ASP.NET MVC", "REST APIs", "Socket.io", "Entity Framework"],
+    items: [".NET Framework 4.8", ".NET Core", "ASP.NET Core", "ASP.NET MVC", "ASP.NET Web Forms", "Entity Framework", "ASMX / SOAP", "REST APIs", "Windows Services", "Quartz.NET", "Node.js", "Express", "Socket.io"],
   },
   {
     title: "Databases",
     icon: "database",
-    items: ["MongoDB", "Mongoose", "SQL Server", "MySQL", "Dapper"],
+    items: ["SQL Server", "MySQL", "MongoDB", "Redis", "Mongoose", "Dapper", "Stored procedures, views & triggers", "Database design", "Data migration"],
+  },
+  {
+    title: "Cloud & Integrations",
+    icon: "cloud",
+    items: ["AWS S3", "AWS Secrets Manager", "AWS SES", "AWS STS", "CloudWatch", "Azure Functions", "Azure Storage", "Azure App Configuration", "Salesforce", "Acumatica", "OneSource Tax", "ReachPay", "ShipStation"],
   },
   {
     title: "Security & Auth",
@@ -165,24 +175,33 @@ export const skillGroups = [
 ];
 
 export const tools = [
-  "Git & GitHub",
-  "VS Code",
   "Visual Studio",
-  "Vite",
+  "VS Code",
+  "Git & GitHub",
+  "Bitbucket & Pipelines",
+  "Jira",
+  "Docker",
+  "MSBuild",
+  "npm / Gulp",
   "Postman",
   "Swagger",
+  "Playwright",
+  "Vitest",
+  "xUnit / Moq",
+  "Serilog / log4net",
+  "Stimulsoft Reports",
+  "Crystal Reports",
+  "RDLC",
   "Vercel",
   "Render",
   "MongoDB Atlas",
   "Cloudinary",
-  "Azure",
-  "Vitest",
-  "xUnit / Moq",
   "React Query",
   "Zod",
   "Chart.js / Recharts",
   "ExcelJS / jsPDF",
-  "Claude Code",
+  "Claude AI / Claude Code",
+  "GitHub Copilot",
 ];
 
 export type ProjectCategory = "Full-Stack" | "Frontend" | ".NET" | "Tools";
