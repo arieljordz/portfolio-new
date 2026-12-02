@@ -3,7 +3,8 @@ import { profile, stats } from "@/data/portfolio";
 import { SocialLinks } from "@/components/shared";
 
 const codeLines: { k: string; v: string }[] = [
-  { k: "role", v: `"Full-Stack Engineer"` },
+  { k: "role", v: `"Senior .NET & Full-Stack Dev"` },
+  { k: "experience", v: `"10+ years"` },
   { k: "frontend", v: `["React", "TypeScript", "Tailwind"]` },
   { k: "backend", v: `["Node.js", "Express", "ASP.NET Core"]` },
   { k: "data", v: `["MongoDB", "SQL Server", "MySQL"]` },

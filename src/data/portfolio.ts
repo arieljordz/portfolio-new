@@ -8,11 +8,11 @@ export const profile = {
   name: "Ariel P. Sueño",
   shortName: "Ariel",
   initials: "APS",
-  role: "Full-Stack Software Engineer",
+  role: "Senior .NET & Full-Stack Developer",
   tagline:
     "I build production-ready web apps end to end — React interfaces, Node.js and .NET APIs, and the databases behind them.",
   about: [
-    "I'm a software engineer from South Cotabato, Philippines, working across the whole stack. I started out building enterprise apps in C# and SQL Server, and today I ship full-stack JavaScript products with React, Node.js and MongoDB.",
+    "I'm a software developer from South Cotabato, Philippines, with 10+ years of experience. I've built and maintained enterprise platforms in C#, ASP.NET and SQL Server — from a building permit system to a multi-tenant print production platform — and I also ship full-stack products with React, Angular, Node.js and MongoDB.",
     "I care about software that holds up in real use: secure auth, clean APIs, reports people can export, and interfaces that feel fast on any device. Problem solver, well-organised, and detail-oriented.",
     "Outside of code: boxing, the outdoors and video games.",
   ],
@@ -35,7 +35,7 @@ export const stats = [
   { value: "15+", label: "Projects built" },
   { value: "500+", label: "Commits since 2025" },
   { value: "5", label: "Live deployments" },
-  { value: "3", label: "Core stacks" },
+  { value: "10+", label: "Years experience" },
 ];
 
 export const focusAreas = [
@@ -61,54 +61,85 @@ export const focusAreas = [
   },
 ];
 
-/**
- * Experience timeline.
- * NOTE: Add employer / company names here if you want them shown —
- * entries are currently written as role + period + what you delivered.
- */
+/** Professional experience — taken from CV (2026). Most recent first. */
 export const experience = [
   {
-    period: "2025 — Present",
-    role: "Full-Stack Developer · MERN",
-    org: "Freelance & personal products",
+    period: "Jan 2025 — Dec 2026",
+    role: "Senior .NET Developer",
+    org: "Intelegencia",
     summary:
-      "Designing, building and deploying full-stack products with React, Node.js, Express and MongoDB.",
+      "Full-stack work on Midnight, a multi-tenant print production management platform covering estimating, order entry, scheduling, CRM, purchasing, warehouse, invoicing and a customer StoreFront.",
     points: [
-      "Shipped an inventory & sales platform (170+ commits) with orders, profit tracking, audit logs and Excel/PDF reporting.",
-      "Built real-time apps with Socket.io — a live betting platform and a collaborative YouTube queue with QR join.",
-      "Hardened APIs with JWT + Google OAuth, Helmet, rate limiting and input validation; media on Cloudinary.",
-      "Deployed frontends to Vercel and APIs to Render with MongoDB Atlas.",
+      "Delivered enhancements and fixes across inventory transactions, order versions, estimating, Digital Job Board, CRM, authentication, reporting and StoreFront workflows.",
+      "Built SOAP/ASMX and REST API features — order-version retrieval and validation, inventory transaction processing, order filtering and ShipStation integrations.",
+      "Designed and packaged SQL Server changes: stored procedures, functions, views, triggers, schema updates and per-ticket release scripts.",
+      "Built Midnight Inventory front-end features in Angular 19/20, TypeScript and Tailwind CSS.",
+      "Maintained ShopFloor data collection, a Windows-based PageDNA import service and an MCP server/API for fulfillment workflows.",
+      "Worked with AWS (S3, Secrets Manager, SES, STS, CloudWatch) and integrations with Salesforce, Acumatica, OneSource Tax, ReachPay and ShipStation.",
+      "Used Claude AI and GitHub Copilot for code analysis, debugging, refactoring and SQL authoring within code review and QA standards.",
     ],
-    stack: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Socket.io"],
+    stack: ["C#", ".NET Framework 4.8", "ASP.NET Web Forms", "SQL Server", "Angular 19/20", "React 19", "AWS", "Redis", "Docker"],
   },
   {
-    period: "2024 — 2025",
-    role: "Backend Developer · .NET APIs",
-    org: "API & architecture work",
-    summary:
-      "Built secure, testable Web APIs on .NET 8 and explored modern architecture patterns.",
+    period: "Jul 2024 — Oct 2024",
+    role: "Backend .NET Developer",
+    org: "Deployed Philippines Inc.",
+    summary: "Enhanced and maintained The Adviser Platform system and its APIs.",
     points: [
-      "Implemented JWT bearer auth and ASP.NET Core Identity with Entity Framework Core and SQL Server.",
-      "Applied CQRS with MediatR and wrote unit tests with xUnit and Moq.",
-      "Built a MongoDB-backed API with AutoMapper; documented endpoints with Swagger.",
-      "Developed a POS system: React frontend over an ASP.NET Core API with printable receipts.",
+      "Maintained and supported the platform's system APIs.",
+      "Maintained Azure Functions, Azure Storage, Azure App Configuration and application logs.",
+      "Performed data migration using Microsoft Azure and managed Azure Portal resources and configuration.",
+      "Investigated and resolved system issues through analysis and troubleshooting.",
     ],
-    stack: [".NET 8", "C#", "EF Core", "SQL Server", "MediatR", "xUnit"],
+    stack: ["C#", ".NET", "Azure Functions", "Azure Storage", "SQL Server"],
   },
   {
-    period: "2023 — 2024",
-    role: "Software Developer · Enterprise .NET",
-    org: "Business applications",
-    summary:
-      "Delivered internal business systems in ASP.NET MVC / Core with SQL Server.",
+    period: "Sep 2022 — Jul 2024",
+    role: "Software Engineer",
+    org: "Concentrix",
+    summary: "Enhanced and maintained the Journal Entry Tool system supporting business operations.",
     points: [
-      "Built admin portals and data-heavy web apps with ASP.NET MVC and Entity Framework.",
-      "Generated RDLC reports and Excel/PDF/CSV exports (EPPlus, iTextSharp, CsvHelper) with Dapper data access.",
-      "Created Windows desktop utilities: an encryption tool, a password manager and a backup manager.",
+      "Designed and built database structures and tables to support application requirements.",
+      "Performed system investigation, analysis, troubleshooting and issue resolution.",
+      "Managed project activities, prepared project plans and monitored implementation progress.",
+      "Provided front-line technical support to end users.",
     ],
-    stack: ["ASP.NET MVC", "C#", "SQL Server", "Dapper", "WinForms"],
+    stack: ["C#", "ASP.NET", "SQL Server"],
+  },
+  {
+    period: "Apr 2017 — Sep 2022",
+    role: "Full Stack Software Developer",
+    org: "Geodata Solutions Inc.",
+    summary: "Developed and implemented the online Building Permit Administration System.",
+    points: [
+      "Designed and maintained database structures and performed data migration with Microsoft SQL Server.",
+      "Interviewed stakeholders and end users to gather and document business and system requirements.",
+      "Ran user acceptance testing and supported project implementation.",
+      "Managed project activities, developed project plans and monitored performance.",
+      "Trained end users and provided front-line technical support.",
+    ],
+    stack: ["C#", "ASP.NET", "SQL Server", "JavaScript"],
+  },
+  {
+    period: "Jun 2015 — Mar 2017",
+    role: "College IT Instructor",
+    org: "Korbel Foundation College, Inc.",
+    summary: "Taught programming and IT fundamentals, and supported the school's enrollment system.",
+    points: [
+      "Taught basic programming using VB.NET and Java.",
+      "Delivered instruction on IT fundamentals and Microsoft Office applications.",
+      "Maintained and supported the school's enrollment system.",
+    ],
+    stack: ["VB.NET", "Java"],
   },
 ];
+
+export const education = {
+  degree: "Bachelor of Science in Information Technology",
+  school: "Holy Child College of Information Technology, Inc.",
+  location: "Surallah, South Cotabato",
+  period: "2011 — 2015",
+};
 
 export const skillGroups = [
   {
