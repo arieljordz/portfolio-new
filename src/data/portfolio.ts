@@ -16,7 +16,7 @@ export const profile = {
     "I care about software that holds up in real use: secure auth, clean APIs, reports people can export, and interfaces that feel fast on any device. Problem solver, well-organised, and detail-oriented.",
     "Outside of code: boxing, the outdoors and video games.",
   ],
-  location: "Sto. Niño, South Cotabato, Philippines",
+  location: "Norala, South Cotabato, Philippines",
   email: "arieljordz@gmail.com",
   phone: "+63 915 957 6151",
   phoneHref: "tel:+639159576151",
