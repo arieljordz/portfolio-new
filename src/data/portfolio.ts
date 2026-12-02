@@ -34,7 +34,7 @@ export const socials = [
 export const stats = [
   { value: "15+", label: "Projects built" },
   { value: "500+", label: "Commits since 2025" },
-  { value: "5", label: "Live deployments" },
+  { value: "10", label: "Live deployments" },
   { value: "10+", label: "Years experience" },
 ];
 
@@ -238,6 +238,23 @@ export const projects: Project[] = [
     liveUrl: "https://inventory-system-brown.vercel.app/",
   },
   {
+    name: "Gym Membership System",
+    year: "2026",
+    category: "Full-Stack",
+    featured: true,
+    description:
+      "A gym membership platform with member self-service, admin management and QR-based entry at the front desk.",
+    highlights: [
+      "Plans, promotions and subscriptions with proof-of-payment approval",
+      "Signed QR membership passes scanned by staff to log attendance",
+      "Email verification, password reset and expiry notifications",
+      "Dashboard analytics plus PDF & Excel reports",
+    ],
+    technologies: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "Chart.js", "Bootstrap"],
+    githubUrl: "https://github.com/arieljordz/gym-membership-system",
+    liveUrl: "https://gym-membership-system-delta.vercel.app/",
+  },
+  {
     name: "YouTube Queue App",
     year: "2025 — 2026",
     category: "Full-Stack",
@@ -267,12 +284,12 @@ export const projects: Project[] = [
     ],
     technologies: ["React", "TypeScript", "Express", "MongoDB", "Tailwind", "shadcn/ui"],
     githubUrl: "https://github.com/arieljordz/visitor-management-pro",
+    liveUrl: "https://visitor-management-pro.vercel.app/",
   },
   {
     name: "Online Betting Platform",
     year: "2025",
     category: "Full-Stack",
-    featured: true,
     description:
       "A real-time betting platform with match management, live odds and wallet balances.",
     highlights: [
@@ -305,6 +322,17 @@ export const projects: Project[] = [
     highlights: [],
     technologies: ["React", "Express", "MongoDB", "Tailwind", "Zod", "Vitest"],
     githubUrl: "https://github.com/arieljordz/e-commerce-app",
+    liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
+  },
+  {
+    name: "E-Learning Exercises",
+    year: "2025",
+    category: "Full-Stack",
+    description:
+      "An online exercise platform where teachers manage students, subjects and question banks with video references, and students answer exercises and track their progress.",
+    highlights: [],
+    technologies: ["React", "Node.js", "MongoDB", "Bootstrap", "Google Sign-In"],
+    liveUrl: "https://e-learning-dun-phi.vercel.app/",
   },
   {
     name: "Race Game",
@@ -325,6 +353,7 @@ export const projects: Project[] = [
     highlights: [],
     technologies: ["React", "Bootstrap", "YouTube API"],
     githubUrl: "https://github.com/arieljordz/YT_SHORTS_APP",
+    liveUrl: "https://youtube-shorts-app-iota.vercel.app/",
   },
   {
     name: ".NET Web API Suite",
