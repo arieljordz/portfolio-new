@@ -355,41 +355,41 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/arieljordz/YT_SHORTS_APP",
     liveUrl: "https://youtube-shorts-app-iota.vercel.app/",
   },
-  {
-    name: ".NET Web API Suite",
-    year: "2024 — 2025",
-    category: ".NET",
-    description:
-      "A set of .NET 8 APIs exploring JWT auth, ASP.NET Identity, CQRS with MediatR and a MongoDB driver backend — with xUnit tests.",
-    highlights: [],
-    technologies: [".NET 8", "C#", "EF Core", "SQL Server", "MediatR", "xUnit"],
-  },
-  {
-    name: "Point of Sale System",
-    year: "2024",
-    category: ".NET",
-    description:
-      "A POS app with a React frontend, an ASP.NET Core API and printable receipts.",
-    highlights: [],
-    technologies: ["React", "ASP.NET Core", "SQL Server", "Swagger"],
-  },
-  {
-    name: "Password Manager Extension",
-    year: "2025",
-    category: "Tools",
-    description:
-      "A Chrome extension for generating, storing and autofilling credentials, with a companion desktop app in C#.",
-    highlights: [],
-    technologies: ["JavaScript", "Chrome Extension", "C#", "WinForms"],
-    githubUrl: "https://github.com/arieljordz/PasswordManagerExtension",
-  },
-  {
-    name: "JET Encryptool",
-    year: "2024",
-    category: "Tools",
-    description:
-      "A Windows desktop utility for encrypting and decrypting text and connection strings, shipped with an installer.",
-    highlights: [],
-    technologies: ["C#", "WinForms", ".NET Framework", "Cryptography"],
-  },
+  // {
+  //   name: ".NET Web API Suite",
+  //   year: "2024 — 2025",
+  //   category: ".NET",
+  //   description:
+  //     "A set of .NET 8 APIs exploring JWT auth, ASP.NET Identity, CQRS with MediatR and a MongoDB driver backend — with xUnit tests.",
+  //   highlights: [],
+  //   technologies: [".NET 8", "C#", "EF Core", "SQL Server", "MediatR", "xUnit"],
+  // },
+  // {
+  //   name: "Point of Sale System",
+  //   year: "2024",
+  //   category: ".NET",
+  //   description:
+  //     "A POS app with a React frontend, an ASP.NET Core API and printable receipts.",
+  //   highlights: [],
+  //   technologies: ["React", "ASP.NET Core", "SQL Server", "Swagger"],
+  // },
+  // {
+  //   name: "Password Manager Extension",
+  //   year: "2025",
+  //   category: "Tools",
+  //   description:
+  //     "A Chrome extension for generating, storing and autofilling credentials, with a companion desktop app in C#.",
+  //   highlights: [],
+  //   technologies: ["JavaScript", "Chrome Extension", "C#", "WinForms"],
+  //   githubUrl: "https://github.com/arieljordz/PasswordManagerExtension",
+  // },
+  // {
+  //   name: "JET Encryptool",
+  //   year: "2024",
+  //   category: "Tools",
+  //   description:
+  //     "A Windows desktop utility for encrypting and decrypting text and connection strings, shipped with an installer.",
+  //   highlights: [],
+  //   technologies: ["C#", "WinForms", ".NET Framework", "Cryptography"],
+  // },
 ];
