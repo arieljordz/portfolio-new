@@ -224,9 +224,10 @@ export const projects: Project[] = [
     name: "E-Commerce Store",
     year: "2026",
     category: "Full-Stack",
+    featured: true,    
     status: "Staging",
     description:
-      "A single-store online shop for the Philippine market: product variants with SKU-level stock, cart and wishlist, checkout with COD or GCash/Maya via PayMongo, and an admin back office for orders, inventory, vouchers and reviews. Installable as a PWA with light/dark themes and tested with Vitest and Supertest.",
+      "A full-featured single-store e-commerce platform designed for the Philippine market, featuring customer shopping, product variant management, secure checkout, and a comprehensive admin dashboard for managing store operations.",
     highlights: [
       "Product catalog with size, color and custom variants, SKU-level inventory tracking, cart and wishlist management",
       "Checkout with Cash on Delivery (COD) and GCash/Maya payments through PayMongo integration",
@@ -235,7 +236,7 @@ export const projects: Project[] = [
       "Progressive Web App (PWA) support with installable experience and light/dark themes",
       "Input validation and automated testing using Zod, Vitest and Supertest",
       ],
-    technologies: ["React", "React Query", "Express", "MongoDB", "Tailwind", "Zod", "PayMongo", "Vitest"],
+    technologies: ["React", "React Query", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Zod", "PayMongo", "Vitest", "Supertest"],
     githubUrl: "https://github.com/arieljordz/e-commerce-app",
     liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
   },
