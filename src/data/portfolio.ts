@@ -221,21 +221,23 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Inventory & Sales System",
-    year: "2025 — 2026",
+    name: "E-Commerce Store",
+    year: "2026",
     category: "Full-Stack",
-    featured: true,
+    status: "Staging",
     description:
-      "A complete inventory, sales and reporting platform for a retail business — my largest project, actively developed for over a year.",
+      "A single-store online shop for the Philippine market: product variants with SKU-level stock, cart and wishlist, checkout with COD or GCash/Maya via PayMongo, and an admin back office for orders, inventory, vouchers and reviews. Installable as a PWA with light/dark themes and tested with Vitest and Supertest.",
     highlights: [
-      "Products, stock adjustments, orders, walk-in sales, freebies and profit tracking",
-      "Dashboard charts plus Excel & PDF report exports",
-      "Audit logs, role-based users and Google sign-in",
-      "Scheduled cron backups and Cloudinary image uploads",
-    ],
-    technologies: ["React", "Node.js", "Express", "MongoDB", "Chart.js", "ExcelJS", "jsPDF"],
-    githubUrl: "https://github.com/arieljordz/inventory-system",
-    liveUrl: "https://inventory-system-brown.vercel.app/",
+      "Product catalog with size, color and custom variants, SKU-level inventory tracking, cart and wishlist management",
+      "Checkout with Cash on Delivery (COD) and GCash/Maya payments through PayMongo integration",
+      "Admin dashboard for managing products, orders, inventory, vouchers, customer reviews and fulfillment",
+      "Order tracking, manual shipping fee configuration and admin-managed order processing",
+      "Progressive Web App (PWA) support with installable experience and light/dark themes",
+      "Input validation and automated testing using Zod, Vitest and Supertest",
+      ],
+    technologies: ["React", "React Query", "Express", "MongoDB", "Tailwind", "Zod", "PayMongo", "Vitest"],
+    githubUrl: "https://github.com/arieljordz/e-commerce-app",
+    liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
   },
   {
     name: "Gym Membership System",
@@ -302,6 +304,23 @@ export const projects: Project[] = [
     liveUrl: "https://kukuysxbet.vercel.app/",
   },
   {
+    name: "Inventory & Sales System",
+    year: "2025 — 2026",
+    category: "Full-Stack",
+    featured: true,
+    description:
+      "An inventory, sales and profit platform for an online seller on Shopee, Lazada and TikTok Shop — my largest project, actively developed since 2025.",
+    highlights: [
+      "Imports marketplace orders, sales and returns, plus walk-in sales and freebies",
+      "Stock movements, price adjustments, commission rates and cost & profit reports with Excel/PDF export",
+      "Admin backups with restore, live progress and ZIP download, plus data cleanup tools",
+      "Optimized MongoDB aggregations and indexes; audit logs, role-based access and feature flags",
+    ],
+    technologies: ["React", "Node.js", "Express", "MongoDB", "Chart.js", "ExcelJS", "jsPDF", "PWA"],
+    githubUrl: "https://github.com/arieljordz/inventory-system",
+    liveUrl: "https://inventory-system-brown.vercel.app/",
+  },
+  {
     name: "Visitor Management System",
     year: "2025",
     category: "Full-Stack",
@@ -311,18 +330,6 @@ export const projects: Project[] = [
     technologies: ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
     githubUrl: "https://github.com/arieljordz/visitor-management-system",
     liveUrl: "https://visitor-management-system-six.vercel.app/",
-  },
-  {
-    name: "E-Commerce Store",
-    year: "2026",
-    category: "Full-Stack",
-    status: "In progress",
-    description:
-      "A single-store MERN shop with product variants, SKU-level stock, COD and e-wallet payments, built test-first.",
-    highlights: [],
-    technologies: ["React", "Express", "MongoDB", "Tailwind", "Zod", "Vitest"],
-    githubUrl: "https://github.com/arieljordz/e-commerce-app",
-    liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
   },
   {
     name: "E-Learning Exercises",
