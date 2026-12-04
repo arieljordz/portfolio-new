@@ -16,7 +16,7 @@ export const profile = {
     "I'm a Senior Full Stack .NET Developer from South Cotabato, Philippines, with 10+ years of experience building and maintaining enterprise applications in C#, ASP.NET, ASP.NET Core, SQL Server, REST/SOAP APIs, Angular, React, AWS and Azure. Today I deliver features across Midnight, a multi-tenant commercial print production platform covering estimating, order management, inventory, CRM, purchasing, invoicing and reporting.",
     "I use AI-assisted development every day (Claude Code, Claude AI and GitHub Copilot) for code analysis, debugging, refactoring, SQL authoring and documentation, and I built a Model Context Protocol (MCP) server and API that exposes fulfillment workflows to AI agents. I'm at home troubleshooting complex application and database issues, third-party integrations and data migrations, within structured development, QA and release workflows.",
     "On my own time I build full-stack side projects with React, Node.js and MongoDB. You'll find several of them below.",
-    "Outside of code: boxing, the outdoors and video games.",
+    "Outside of code: basketball, the outdoors and video games.",
   ],
   location: "Norala, South Cotabato, Philippines",
   email: "arieljordz@gmail.com",
