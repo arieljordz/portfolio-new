@@ -9,6 +9,7 @@ import {
   Linkedin,
   Server,
   ShieldCheck,
+  Sparkles,
   Youtube,
   type LucideIcon,
 } from "lucide-react";
@@ -27,6 +28,7 @@ export const iconMap: Record<string, LucideIcon> = {
   database: Database,
   cloud: Cloud,
   shield: ShieldCheck,
+  sparkles: Sparkles,
 };
 
 type SectionHeadingProps = {

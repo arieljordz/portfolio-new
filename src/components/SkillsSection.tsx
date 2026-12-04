@@ -13,7 +13,7 @@ const SkillsSection = () => {
           description="Languages, frameworks, cloud services and tools I've used across 10+ years of professional work and personal projects."
         />
 
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2 md:[&>*:last-child:nth-child(odd)]:col-span-2">
           {skillGroups.map((group, i) => {
             const Icon = iconMap[group.icon];
             return (

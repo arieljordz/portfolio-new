@@ -3,12 +3,13 @@ import { profile, stats } from "@/data/portfolio";
 import { SocialLinks } from "@/components/shared";
 
 const codeLines: { k: string; v: string }[] = [
-  { k: "role", v: `"Senior .NET & Full-Stack Dev"` },
+  { k: "role", v: `"Senior Full Stack .NET Dev"` },
   { k: "experience", v: `"10+ years"` },
-  { k: "frontend", v: `["React", "TypeScript", "Tailwind"]` },
-  { k: "backend", v: `["Node.js", "Express", "ASP.NET Core"]` },
-  { k: "data", v: `["MongoDB", "SQL Server", "MySQL"]` },
-  { k: "shipping", v: `["Vercel", "Render", "Atlas"]` },
+  { k: "backend", v: `["C#", "ASP.NET Core", "Node.js"]` },
+  { k: "frontend", v: `["Angular", "React", "TypeScript"]` },
+  { k: "data", v: `["SQL Server", "MongoDB", "Redis"]` },
+  { k: "cloud", v: `["AWS", "Azure", "Vercel"]` },
+  { k: "ai", v: `["Claude Code", "Copilot", "MCP"]` },
   { k: "openToWork", v: "true" },
 ];
 
@@ -30,7 +31,11 @@ const HeroSection = () => {
             <span className="text-gradient">I build for the web.</span>
           </h1>
 
-          <p className="animate-enter mt-6 max-w-xl text-base text-muted-foreground sm:text-lg" style={{ animationDelay: "160ms" }}>
+          <p className="animate-enter mt-6 font-mono text-xs uppercase tracking-wider text-primary sm:text-sm" style={{ animationDelay: "140ms" }}>
+            {profile.specialty}
+          </p>
+
+          <p className="animate-enter mt-3 max-w-xl text-base text-muted-foreground sm:text-lg" style={{ animationDelay: "160ms" }}>
             {profile.role} — {profile.tagline}
           </p>
 
