@@ -243,7 +243,8 @@ export const projects: Project[] = [
       ],
     technologies: ["React", "React Query", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Zod", "PayMongo", "Vitest", "Supertest"],
     githubUrl: "https://github.com/arieljordz/e-commerce-app",
-    liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
+    // liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
+    liveUrl: "https://e-commerce-app-ok55.onrender.com/",
   },
   {
     name: "Inventory & Sales System",
@@ -260,7 +261,8 @@ export const projects: Project[] = [
     ],
     technologies: ["React", "Node.js", "Express", "MongoDB", "Chart.js", "ExcelJS", "jsPDF", "PWA"],
     githubUrl: "https://github.com/arieljordz/inventory-system",
-    liveUrl: "https://inventory-system-brown.vercel.app/",
+    // liveUrl: "https://inventory-system-brown.vercel.app/",
+    liveUrl: "https://inventory-system-app-wip1.onrender.com/",
   },
   {
     name: "Gym Membership System",
@@ -277,7 +279,8 @@ export const projects: Project[] = [
     ],
     technologies: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "Chart.js", "Bootstrap"],
     githubUrl: "https://github.com/arieljordz/gym-membership-system",
-    liveUrl: "https://gym-membership-system-delta.vercel.app/",
+    // liveUrl: "https://gym-membership-system-delta.vercel.app/",
+    liveUrl: "https://gym-membership-system-app.onrender.com/",
   },
   {
     name: "Visitor Management Pro",
@@ -293,7 +296,8 @@ export const projects: Project[] = [
     ],
     technologies: ["React", "TypeScript", "Express", "MongoDB", "Tailwind", "shadcn/ui"],
     githubUrl: "https://github.com/arieljordz/visitor-management-pro",
-    liveUrl: "https://visitor-management-pro.vercel.app/",
+    // liveUrl: "https://visitor-management-pro.vercel.app/",
+    liveUrl: "https://visitor-management-pro-app.onrender.com/",
   },
   {
     name: "YouTube Queue App",
@@ -309,7 +313,8 @@ export const projects: Project[] = [
     ],
     technologies: ["React", "Node.js", "MongoDB", "PWA", "Bootstrap"],
     githubUrl: "https://github.com/arieljordz/YT_QUEUE_APP",
-    liveUrl: "https://youtube-queueing-app.vercel.app/",
+    // liveUrl: "https://youtube-queueing-app.vercel.app/",
+    liveUrl: "https://yt-queue-app-zrvc.onrender.com/",
   },
   {
     name: "Online Betting Platform",
@@ -324,7 +329,8 @@ export const projects: Project[] = [
     ],
     technologies: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "Cloudinary"],
     githubUrl: "https://github.com/arieljordz/kukuysXbet",
-    liveUrl: "https://kukuysxbet.vercel.app/",
+    // liveUrl: "https://kukuysxbet.vercel.app/",
+    liveUrl: "https://kukuys-x-bet-app.onrender.com/",
   },
   {
     name: "Visitor Management System",
@@ -335,7 +341,8 @@ export const projects: Project[] = [
     highlights: [],
     technologies: ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
     githubUrl: "https://github.com/arieljordz/visitor-management-system",
-    liveUrl: "https://visitor-management-system-six.vercel.app/",
+    // liveUrl: "https://visitor-management-system-six.vercel.app/",
+    liveUrl: "https://visitor-management-system-jws5.onrender.com/",
   },
   {
     name: "E-Learning Exercises",
@@ -356,7 +363,8 @@ export const projects: Project[] = [
     highlights: [],
     technologies: ["React", "Bootstrap", "Local Storage"],
     githubUrl: "https://github.com/arieljordz/KukuysRace",
-    liveUrl: "https://kukuys-race.vercel.app/",
+    // liveUrl: "https://kukuys-race.vercel.app/",
+    liveUrl: "https://kukuys-racing-app.onrender.com/",
   },
   {
     name: "YouTube Shorts Viewer",
@@ -366,7 +374,8 @@ export const projects: Project[] = [
     highlights: [],
     technologies: ["React", "Bootstrap", "YouTube API"],
     githubUrl: "https://github.com/arieljordz/YT_SHORTS_APP",
-    liveUrl: "https://youtube-shorts-app-iota.vercel.app/",
+    // liveUrl: "https://youtube-shorts-app-iota.vercel.app/",
+    liveUrl: "https://yt-shorts-app.onrender.com/",
   },
   // {
   //   name: ".NET Web API Suite",
