@@ -17,7 +17,7 @@ export default defineConfig(({ mode }) => ({
     VitePWA({
       registerType: "autoUpdate",
       injectRegister: "auto",
-      includeAssets: ["apple-touch-icon.png", "favicon.svg", "images/aps-icon.png"],
+      includeAssets: ["apple-touch-icon-v2.png", "favicon.svg", "images/aps-icon.png"],
       manifest: {
         name: "Ariel Sueño | Portfolio",
         short_name: "Ariel S.",
@@ -28,9 +28,9 @@ export default defineConfig(({ mode }) => ({
         theme_color: "#0b0f17",
         background_color: "#0b0f17",
         icons: [
-          { src: "pwa-192x192.png", sizes: "192x192", type: "image/png" },
-          { src: "pwa-512x512.png", sizes: "512x512", type: "image/png" },
-          { src: "maskable-icon-512x512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+          { src: "pwa-192x192-v2.png", sizes: "192x192", type: "image/png" },
+          { src: "pwa-512x512-v2.png", sizes: "512x512", type: "image/png" },
+          { src: "maskable-icon-512x512-v2.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
         ],
       },
       workbox: {
