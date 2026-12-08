@@ -17,7 +17,7 @@ export default defineConfig(({ mode }) => ({
     VitePWA({
       registerType: "autoUpdate",
       injectRegister: "auto",
-      includeAssets: ["apple-touch-icon.png", "images/aps-icon.jpeg"],
+      includeAssets: ["apple-touch-icon.png", "favicon.svg", "images/aps-icon.png"],
       manifest: {
         name: "Ariel Sueño | Portfolio",
         short_name: "Ariel S.",
