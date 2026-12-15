@@ -51,7 +51,7 @@ const FeaturedCard = ({ project, index }: { project: Project; index: number }) =
     <h3 className="mb-3 text-2xl font-semibold">{project.name}</h3>
     <p className="mb-5 leading-relaxed text-muted-foreground">{project.description}</p>
 
-    {project.highlights.length > 0 && (
+    {project.highlights && project.highlights.length > 0 && (
       <ul className="mb-6 space-y-2 border-l border-primary/30 pl-4">
         {project.highlights.map((h) => (
           <li key={h} className="text-sm text-foreground/85">

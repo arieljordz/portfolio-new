@@ -217,7 +217,7 @@ export type Project = {
   year: string;
   category: ProjectCategory;
   description: string;
-  highlights: string[];
+  highlights?: string[];
   technologies: string[];
   githubUrl?: string;
   liveUrl?: string;
@@ -226,26 +226,6 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  {
-    name: "E-Commerce Store",
-    year: "2026",
-    category: "Full-Stack",
-    featured: true,    
-    status: "Staging",
-    description:
-      "A single-store e-commerce platform for managing online shopping, product inventory, customer orders and payments, with an admin dashboard for managing store operations.",
-    highlights: [
-      "Product catalog with size, color and custom variants, SKU-level inventory tracking",
-      "Shopping cart, wishlist and checkout with COD and GCash/Maya via PayMongo",
-      "Admin management for products, orders, inventory, vouchers and customer reviews",
-      "Manual shipping fee configuration and admin-managed order fulfillment",
-      "Installable PWA with offline page, light/dark themes and responsive storefront & admin",
-      ],
-    technologies: ["React", "React Query", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Zod", "PayMongo", "Nodemailer", "PWA", "Vitest", "Supertest", "GitHub Actions"],
-    githubUrl: "https://github.com/arieljordz/e-commerce-app",
-    // liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
-    liveUrl: "https://e-commerce-app-ok55.onrender.com/",
-  },
   {
     name: "Inventory & Sales System",
     year: "2025 — 2026",
@@ -259,11 +239,64 @@ export const projects: Project[] = [
       "Admin backups with restore, live progress and ZIP download, plus data cleanup tools",
       "Optimized MongoDB aggregations and indexes; audit logs, role-based access and feature flags",
       "Redesigned UI with global search, product image uploads and an installable app",
+      "Read-only API-key access for its own MCP server, so Claude can answer stock and sales questions",
     ],
-    technologies: ["React", "Node.js", "Express", "MongoDB", "Bootstrap", "Sass", "Chart.js", "ExcelJS", "jsPDF", "Cloudinary", "Google Sign-In", "Playwright", "PWA"],
+    technologies: ["React", "Node.js", "Express", "MongoDB", "Bootstrap", "Sass", "Chart.js", "ExcelJS", "jsPDF", "Cloudinary", "Google Sign-In", "Playwright", "PWA", "MCP"],
     githubUrl: "https://github.com/arieljordz/inventory-system",
     // liveUrl: "https://inventory-system-brown.vercel.app/",
     liveUrl: "https://inventory-system-app-wip1.onrender.com/",
+  },
+  {
+    name: "Inventory MCP Server",
+    year: "2026",
+    category: "Tools",
+    featured: true,
+    description:
+      "A read-only Model Context Protocol server for my Inventory & Sales System, so Claude can answer questions like \"what needs reordering?\" or \"how did Shopee do this month?\".",
+    highlights: [
+      "Seven tools: inventory search, low stock, bundle build capacity, stock movements, orders and sales & profit summaries",
+      "Talks to the backend over HTTP with a read-only API key tied to a dedicated service account",
+      "Runs locally over stdio or hosted over Streamable HTTP, with OAuth sign-in for claude.ai and the Claude apps",
+      "Typed tool schemas with Zod and tests with Vitest",
+    ],
+    technologies: ["TypeScript", "MCP SDK", "Node.js", "Express", "Zod", "OAuth", "Vitest"],
+  },
+  {
+    name: "E-Commerce Store",
+    year: "2026",
+    category: "Full-Stack",
+    featured: true,
+    status: "Staging",
+    description:
+      "A single-store e-commerce platform for managing online shopping, product inventory, customer orders and payments, with an admin dashboard for managing store operations.",
+    highlights: [
+      "Product catalog with size, color and custom variants, SKU-level inventory tracking",
+      "Shopping cart, wishlist and checkout with COD and GCash/Maya via PayMongo",
+      "Admin management for products, orders, inventory, vouchers and customer reviews",
+      "Manual shipping fee configuration and admin-managed order fulfillment",
+      "Installable PWA with offline page, light/dark themes and responsive storefront & admin",
+    ],
+    technologies: ["React", "React Query", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Zod", "PayMongo", "Nodemailer", "PWA", "Vitest", "Supertest", "GitHub Actions"],
+    githubUrl: "https://github.com/arieljordz/e-commerce-app",
+    // liveUrl: "https://e-commerce-app-gules-alpha.vercel.app/",
+    liveUrl: "https://e-commerce-app-ok55.onrender.com/",
+  },
+  {
+    name: "Speed Racer",
+    year: "2026",
+    category: "Full-Stack",
+    featured: true,
+    description:
+      "A pixel-art, top-down arcade lane racer with online multiplayer — dodge traffic across four lanes while the road keeps getting faster.",
+    highlights: [
+      "Pixel-art sprites and chiptune audio generated in code; installable PWA that plays offline",
+      "Real-time 4-player multiplayer with matchmaking, accept prompts and racer bumps over Socket.io",
+      "Accounts and a global leaderboard whose server rejects impossible runs",
+      "Tested with Vitest, Supertest and Playwright on desktop, tablet and phones",
+    ],
+    technologies: ["React", "Vite", "Tailwind CSS", "Socket.io", "Node.js", "Express", "MongoDB", "JWT", "Zod", "Web Audio API", "PWA", "Vitest", "Playwright"],
+    githubUrl: "https://github.com/arieljordz/speed-racer-app",
+    liveUrl: "https://speed-racer-app.onrender.com",
   },
   {
     name: "Gym Membership System",
@@ -302,10 +335,24 @@ export const projects: Project[] = [
     liveUrl: "https://visitor-management-pro-app.onrender.com/",
   },
   {
+    name: "ReusableAuth – Identity Provider",
+    year: "2026",
+    category: ".NET",
+    description:
+      "A central OAuth 2.0 / OpenID Connect identity provider on ASP.NET Core 10 that any React, Angular, .NET or Node.js app can plug into instead of rebuilding login each time.",
+    highlights: [
+      "OpenIddict with Authorization Code + PKCE, refresh token rotation with reuse detection, client credentials and introspection",
+      "Roles, permission-based authorization and a client application management API",
+      "Audit logging, signing key rotation, rate limiting and security headers",
+      "Docker deployment plus React, Angular, ASP.NET Core and Node.js integration samples",
+    ],
+    technologies: ["ASP.NET Core 10", "C#", "OpenIddict", "ASP.NET Identity", "EF Core", "SQL Server", "CQRS", "FluentValidation", "Serilog", "Docker", "xUnit"],
+    githubUrl: "https://github.com/arieljordz/reusable-auth-api",
+  },
+  {
     name: "YouTube Queue App",
     year: "2025 — 2026",
     category: "Full-Stack",
-    // featured: true,
     description:
       "A shared video queue for parties and groups — guests join a room by QR code and add songs while one screen plays them in order.",
     highlights: [
@@ -336,85 +383,14 @@ export const projects: Project[] = [
     liveUrl: "https://kukuys-x-bet-app.onrender.com/",
   },
   {
-    name: "Visitor Management System",
-    year: "2025",
-    category: "Full-Stack",
-    description:
-      "The original visitor check-in system with image uploads, real-time updates and an admin dashboard.",
-    highlights: [],
-    technologies: ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
-    githubUrl: "https://github.com/arieljordz/visitor-management-system",
-    // liveUrl: "https://visitor-management-system-six.vercel.app/",
-    liveUrl: "https://visitor-management-system-jws5.onrender.com/",
-  },
-  {
-    name: "E-Learning Exercises",
-    year: "2025",
-    category: "Full-Stack",
-    description:
-      "An online exercise platform where teachers manage students, subjects and question banks with video references, and students answer exercises and track their progress.",
-    highlights: [],
-    technologies: ["React", "Node.js", "MongoDB", "Bootstrap", "Google Sign-In"],
-    liveUrl: "https://e-learning-dun-phi.vercel.app/",
-  },
-  {
     name: "Race Game",
     year: "2025 — 2026",
     category: "Frontend",
     description:
       "An arcade-style stickman racing game with a fair, pre-planned race engine, elimination mode, winner celebrations and synthesized sound — installable as a PWA.",
-    highlights: [],
     technologies: ["React", "Vite", "Web Audio API", "Local Storage", "Vitest", "PWA"],
     githubUrl: "https://github.com/arieljordz/kukuys-racing-app",
     // liveUrl: "https://kukuys-race.vercel.app/",
     liveUrl: "https://kukuys-racing-app.onrender.com/",
   },
-  {
-    name: "YouTube Shorts Viewer",
-    year: "2025",
-    category: "Frontend",
-    description: "A lightweight React client for browsing and playing YouTube Shorts.",
-    highlights: [],
-    technologies: ["React", "Bootstrap", "YouTube API"],
-    githubUrl: "https://github.com/arieljordz/yt-shorts-app",
-    // liveUrl: "https://youtube-shorts-app-iota.vercel.app/",
-    liveUrl: "https://yt-shorts-app.onrender.com/",
-  },
-  // {
-  //   name: ".NET Web API Suite",
-  //   year: "2024 — 2025",
-  //   category: ".NET",
-  //   description:
-  //     "A set of .NET 8 APIs exploring JWT auth, ASP.NET Identity, CQRS with MediatR and a MongoDB driver backend — with xUnit tests.",
-  //   highlights: [],
-  //   technologies: [".NET 8", "C#", "EF Core", "SQL Server", "MediatR", "xUnit"],
-  // },
-  // {
-  //   name: "Point of Sale System",
-  //   year: "2024",
-  //   category: ".NET",
-  //   description:
-  //     "A POS app with a React frontend, an ASP.NET Core API and printable receipts.",
-  //   highlights: [],
-  //   technologies: ["React", "ASP.NET Core", "SQL Server", "Swagger"],
-  // },
-  // {
-  //   name: "Password Manager Extension",
-  //   year: "2025",
-  //   category: "Tools",
-  //   description:
-  //     "A Chrome extension for generating, storing and autofilling credentials, with a companion desktop app in C#.",
-  //   highlights: [],
-  //   technologies: ["JavaScript", "Chrome Extension", "C#", "WinForms"],
-  //   githubUrl: "https://github.com/arieljordz/PasswordManagerExtension",
-  // },
-  // {
-  //   name: "JET Encryptool",
-  //   year: "2024",
-  //   category: "Tools",
-  //   description:
-  //     "A Windows desktop utility for encrypting and decrypting text and connection strings, shipped with an installer.",
-  //   highlights: [],
-  //   technologies: ["C#", "WinForms", ".NET Framework", "Cryptography"],
-  // },
 ];
