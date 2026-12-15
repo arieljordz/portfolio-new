@@ -7,8 +7,8 @@ const codeLines: { k: string; v: string }[] = [
   { k: "experience", v: `"10+ years"` },
   { k: "backend", v: `["C#", "ASP.NET Core", "Node.js"]` },
   { k: "frontend", v: `["Angular", "React", "TypeScript"]` },
-  { k: "data", v: `["SQL Server", "MongoDB", "Redis"]` },
-  { k: "cloud", v: `["AWS", "Azure", "Vercel"]` },
+  { k: "data", v: `["SQL Server", "MongoDB", "PostgreSQL", "Redis"]` },
+  { k: "cloud", v: `["AWS", "Azure", "Vercel", "Render"]` },
   { k: "ai", v: `["Claude Code", "Copilot", "MCP"]` },
   { k: "openToWork", v: "true" },
 ];
