@@ -83,7 +83,7 @@ export const experience = [
       "Resolve application, API, database and integration issues; improve error handling, logging, validation, startup behavior and data-processing reliability.",
       "Follow ticket-based development and release processes using Git, Bitbucket pull requests, QA, release-candidate branches and deployment scripts.",
     ],
-    stack: ["C#", ".NET Framework 4.8", "ASP.NET Web Forms", "SQL Server", "Angular 19/20", "React 19", "AWS", "Redis", "Claude Code"],
+    stack: ["C#", ".NET Framework 4.8", "ASP.NET Web Forms", "SOAP/ASMX", "REST APIs", "SQL Server", "T-SQL", "Angular 19/20", "TypeScript", "React 19", "Redux", "Tailwind CSS", "AWS", "Redis", "Quartz.NET", "Docker", "Git", "Bitbucket", "Claude Code", "GitHub Copilot"],
   },
   {
     period: "Jul 2024 — Oct 2024",
