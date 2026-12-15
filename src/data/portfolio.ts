@@ -14,8 +14,8 @@ export const profile = {
     "I build and maintain enterprise business applications in C#, ASP.NET and SQL Server, with Angular and React front ends and AWS/Azure services behind them.",
   about: [
     "I'm a Senior Full Stack .NET Developer from South Cotabato, Philippines, with 10+ years of experience building and maintaining enterprise applications in C#, ASP.NET, ASP.NET Core, SQL Server, REST/SOAP APIs, Angular, React, AWS and Azure. Today I deliver features across Midnight, a multi-tenant commercial print production platform covering estimating, order management, inventory, CRM, purchasing, invoicing and reporting.",
-    "I use AI-assisted development every day (Claude Code, Claude AI and GitHub Copilot) for code analysis, debugging, refactoring, SQL authoring and documentation, and I built a Model Context Protocol (MCP) server and API that exposes fulfillment workflows to AI agents. I'm at home troubleshooting complex application and database issues, third-party integrations and data migrations, within structured development, QA and release workflows.",
-    "On my own time I build full-stack side projects with React, Node.js and MongoDB. You'll find several of them below.",
+    "I use AI-assisted development every day (Claude Code, Claude AI and GitHub Copilot) for code analysis, debugging, refactoring, SQL authoring and documentation. At work I built a Model Context Protocol (MCP) server and API that exposes fulfillment workflows to AI agents, and on my own I built one that lets Claude answer stock and sales questions from my inventory system. I'm at home troubleshooting complex application and database issues, query performance, third-party integrations and data migrations, within structured development, QA and release workflows.",
+    "On my own time I build full-stack side projects: React, TypeScript, Node.js and MongoDB apps with real-time multiplayer and installable PWAs, an OAuth 2.0 / OpenID Connect identity provider on ASP.NET Core 10, and MCP servers for AI agents. You'll find them below.",
     "Outside of code: basketball, the outdoors and video games.",
   ],
   location: "Norala, South Cotabato, Philippines",
@@ -36,7 +36,7 @@ export const socials = [
 export const stats = [
   { value: "15+", label: "Projects built" },
   { value: "500+", label: "Commits since 2025" },
-  { value: "10", label: "Live deployments" },
+  { value: "8", label: "Live deployments" },
   { value: "10+", label: "Years experience" },
 ];
 
@@ -44,7 +44,7 @@ export const focusAreas = [
   {
     title: "Frontend",
     icon: "layout",
-    text: "Angular 19/20 and React 19 UIs in TypeScript with Tailwind CSS and Bootstrap: dashboards, forms, search and validation.",
+    text: "Angular 19/20 and React 19 UIs in TypeScript with Redux, Vite, Tailwind CSS and Bootstrap: dashboards, forms, search and validation.",
   },
   {
     title: "Backend & APIs",
@@ -54,12 +54,12 @@ export const focusAreas = [
   {
     title: "Data & Reporting",
     icon: "database",
-    text: "SQL Server stored procedures, views, triggers and release scripts, plus MongoDB and MySQL, data migration and Stimulsoft/Crystal reports.",
+    text: "SQL Server stored procedures, functions, views, triggers, query optimization and release scripts, plus MongoDB and MySQL, data migration and Stimulsoft/Crystal reports.",
   },
   {
     title: "AI-Augmented Engineering",
     icon: "sparkles",
-    text: "Daily Claude Code and GitHub Copilot workflows for analysis, debugging and refactoring, plus an MCP server that exposes fulfillment workflows to AI agents.",
+    text: "Daily Claude Code and GitHub Copilot workflows for analysis, debugging and refactoring, plus MCP servers that expose fulfillment and inventory data to AI agents.",
   },
 ];
 
