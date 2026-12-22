@@ -36,7 +36,7 @@ export const socials = [
 export const stats = [
   { value: "15+", label: "Projects built" },
   { value: "500+", label: "Commits since 2025" },
-  { value: "8", label: "Live deployments" },
+  { value: "9", label: "Live deployments" },
   { value: "10+", label: "Years experience" },
 ];
 
@@ -348,6 +348,23 @@ export const projects: Project[] = [
     ],
     technologies: ["ASP.NET Core 10", "C#", "OpenIddict", "ASP.NET Identity", "EF Core", "SQL Server", "CQRS", "FluentValidation", "Serilog", "Docker", "xUnit"],
     githubUrl: "https://github.com/arieljordz/reusable-auth-api",
+  },
+  {
+    name: "E-Learning Platform",
+    year: "2025 — 2026",
+    category: "Full-Stack",
+    description:
+      "A rebuilt e-learning platform where teachers publish lessons and timed quizzes to their classes, and students read, take quizzes and track their results — installable as a PWA.",
+    highlights: [
+      "Rich-text lessons with drafts, previews and publishing, limited to chosen classes when needed",
+      "Multiple-choice, true/false and fill-in-the-blank quizzes with a passing score",
+      "Server-timed attempts with autosave, resume after refresh and grading on the backend",
+      "Admin, teacher and student roles, reports and audit logs; tested with Vitest and Supertest",
+    ],
+    technologies: ["React", "Redux Toolkit", "Vite", "Tailwind CSS", "Node.js", "Express", "MongoDB", "JWT", "Zod", "Tiptap", "Swagger", "PWA", "Vitest", "Supertest"],
+    githubUrl: "https://github.com/arieljordz/e-learning-app",
+    // liveUrl: "https://e-learning-dun-phi.vercel.app/",
+    liveUrl: "https://e-learning-app-4rc8.onrender.com/",
   },
   {
     name: "YouTube Queue App",
