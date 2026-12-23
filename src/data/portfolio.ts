@@ -15,7 +15,7 @@ export const profile = {
   about: [
     "I'm a Senior Full Stack .NET Developer from South Cotabato, Philippines, with 10+ years of experience building and maintaining enterprise applications in C#, ASP.NET, ASP.NET Core, SQL Server, REST/SOAP APIs, Angular, React, AWS and Azure. Today I deliver features across Midnight, a multi-tenant commercial print production platform covering estimating, order management, inventory, CRM, purchasing, invoicing and reporting.",
     "I use AI-assisted development every day (Claude Code, Claude AI and GitHub Copilot) for code analysis, debugging, refactoring, SQL authoring and documentation. At work I built a Model Context Protocol (MCP) server and API that exposes fulfillment workflows to AI agents, and on my own I built one that lets Claude answer stock and sales questions from my inventory system. I'm at home troubleshooting complex application and database issues, query performance, third-party integrations and data migrations, within structured development, QA and release workflows.",
-    "On my own time I build full-stack side projects: React, TypeScript, Node.js and MongoDB apps with real-time multiplayer and installable PWAs, an OAuth 2.0 / OpenID Connect identity provider on ASP.NET Core 10, and MCP servers for AI agents. You'll find them below.",
+    "On my own time I build full-stack side projects: React, TypeScript, Node.js and MongoDB apps with real-time multiplayer and installable PWAs, a React Native learning game for kids, an OAuth 2.0 / OpenID Connect identity provider on ASP.NET Core 10, and MCP servers for AI agents. You'll find them below.",
     "Outside of code: basketball, the outdoors and video games.",
   ],
   location: "Norala, South Cotabato, Philippines",
@@ -36,7 +36,7 @@ export const socials = [
 export const stats = [
   { value: "15+", label: "Projects built" },
   { value: "500+", label: "Commits since 2025" },
-  { value: "9", label: "Live deployments" },
+  { value: "8", label: "Live deployments" },
   { value: "10+", label: "Years experience" },
 ];
 
@@ -153,7 +153,7 @@ export const skillGroups = [
   {
     title: "Frontend",
     icon: "layout",
-    items: ["React 19", "Angular 19/20", "AngularJS", "Redux", "Vite", "Tailwind CSS", "Bootstrap", "shadcn/ui", "DevExpress", "Ext.NET / ExtJS", "AjaxControlToolkit"],
+    items: ["React 19", "React Native", "Expo", "Angular 19/20", "AngularJS", "Redux", "Vite", "Tailwind CSS", "Bootstrap", "shadcn/ui", "DevExpress", "Ext.NET / ExtJS", "AjaxControlToolkit"],
   },
   {
     title: "Backend & .NET",
@@ -210,7 +210,7 @@ export const tools = [
   "ExcelJS / jsPDF",
 ];
 
-export type ProjectCategory = "Full-Stack" | "Frontend" | ".NET" | "Tools";
+export type ProjectCategory = "Full-Stack" | "Mobile" | "Frontend" | ".NET" | "Tools";
 
 export type Project = {
   name: string;
@@ -287,14 +287,15 @@ export const projects: Project[] = [
     category: "Full-Stack",
     featured: true,
     description:
-      "A pixel-art, top-down arcade lane racer with online multiplayer — dodge traffic across four lanes while the road keeps getting faster.",
+      "A 3D arcade lane racer with online multiplayer — dodge traffic across four lanes while the road keeps getting faster.",
     highlights: [
-      "Pixel-art sprites and chiptune audio generated in code; installable PWA that plays offline",
+      "Cel-shaded 3D cars, tracks and crash effects built in code with Three.js, with an automatic 2D fallback",
+      "Synthesized chiptune audio and an installable PWA that plays offline",
       "Real-time 4-player multiplayer with matchmaking, accept prompts and racer bumps over Socket.io",
       "Accounts and a global leaderboard whose server rejects impossible runs",
       "Tested with Vitest, Supertest and Playwright on desktop, tablet and phones",
     ],
-    technologies: ["React", "Vite", "Tailwind CSS", "Socket.io", "Node.js", "Express", "MongoDB", "JWT", "Zod", "Web Audio API", "PWA", "Vitest", "Playwright"],
+    technologies: ["React", "Three.js", "Vite", "Tailwind CSS", "Socket.io", "Node.js", "Express", "MongoDB", "JWT", "Zod", "Web Audio API", "PWA", "Vitest", "Playwright"],
     githubUrl: "https://github.com/arieljordz/speed-racer-app",
     liveUrl: "https://speed-racer-app.onrender.com",
   },
@@ -353,13 +354,14 @@ export const projects: Project[] = [
     name: "E-Learning Platform",
     year: "2025 — 2026",
     category: "Full-Stack",
+    featured: true,
     description:
       "A rebuilt e-learning platform where teachers publish lessons and timed quizzes to their classes, and students read, take quizzes and track their results — installable as a PWA.",
     highlights: [
-      "Rich-text lessons with drafts, previews and publishing, limited to chosen classes when needed",
-      "Multiple-choice, true/false and fill-in-the-blank quizzes with a passing score",
-      "Server-timed attempts with autosave, resume after refresh and grading on the backend",
-      "Admin, teacher and student roles, reports and audit logs; tested with Vitest and Supertest",
+      "Rich-text lessons with images and YouTube videos, drafts and publishing to chosen classes",
+      "Auto-graded quizzes plus teacher-graded essays, with question banks, shuffling and extra attempts",
+      "Server-timed attempts with autosave and resume after refresh; certificates, badges and leaderboards",
+      "Admin, teacher and student roles with analytics, notifications and audit logs; tested with Vitest and Supertest",
     ],
     technologies: ["React", "Redux Toolkit", "Vite", "Tailwind CSS", "Node.js", "Express", "MongoDB", "JWT", "Zod", "Tiptap", "Swagger", "PWA", "Vitest", "Supertest"],
     githubUrl: "https://github.com/arieljordz/e-learning-app",
@@ -383,21 +385,21 @@ export const projects: Project[] = [
     liveUrl: "https://yt-queue-app-zrvc.onrender.com/",
   },
   {
-    name: "Online Betting Platform",
-    year: "2025 — 2026",
-    category: "Full-Stack",
+    name: "BrainQuest Kids",
+    year: "2026",
+    category: "Mobile",
+    featured: true,
+    status: "In development",
     description:
-      "A real-time betting platform with match management, live odds and wallet balances.",
+      "An educational adventure RPG for children aged 6–12, where kids complete lessons and quests to relight the Knowledge Crystals of the Realm of Lumina.",
     highlights: [
-      "Live odds and match updates over WebSockets",
-      "Deposits, withdrawals and transaction history",
-      "Google OAuth login, notifications and receipt uploads",
-      "Mobile-first redesign of player and admin screens; installable as a PWA",
+      "Five worlds covering math, English, science, geography & history and life skills, with paths for grades 1–6",
+      "Multiple-choice, drag-and-drop, matching and typing activities with XP, coins, badges and a character shop",
+      "Plays offline with progress saved on the phone; no accounts, only anonymous results are sent",
+      "Owner dashboard to edit questions, worlds, quests and badges and publish them to phones without an app update",
     ],
-    technologies: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "Cloudinary", "Bootstrap", "PWA"],
-    githubUrl: "https://github.com/arieljordz/kukuys-x-bet-app",
-    // liveUrl: "https://kukuysxbet.vercel.app/",
-    liveUrl: "https://kukuys-x-bet-app.onrender.com/",
+    technologies: ["React Native", "Expo", "Expo Router", "Zustand", "SQLite", "Reanimated", "Node.js", "Express", "MongoDB", "Zod", "Jest", "Supertest"],
+    githubUrl: "https://github.com/arieljordz/brain-quest-kids-app",
   },
   {
     name: "Race Game",

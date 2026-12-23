@@ -4,7 +4,7 @@ import { projects, type Project, type ProjectCategory } from "@/data/portfolio";
 import { SectionHeading } from "@/components/shared";
 import { cn } from "@/lib/utils";
 
-const filters: ("All" | ProjectCategory)[] = ["All", "Full-Stack", "Frontend", ".NET", "Tools"];
+const filters: ("All" | ProjectCategory)[] = ["All", "Full-Stack", "Mobile", "Frontend", ".NET", "Tools"];
 
 const ProjectLinks = ({ project, compact = false }: { project: Project; compact?: boolean }) => {
   if (!project.githubUrl && !project.liveUrl) {
@@ -46,7 +46,14 @@ const FeaturedCard = ({ project, index }: { project: Project; index: number }) =
       <span className="inline-flex items-center gap-1.5 font-mono text-xs text-primary">
         <Sparkles className="h-3.5 w-3.5" /> Featured · {project.year}
       </span>
-      <span className="font-mono text-xs text-muted-foreground">{project.category}</span>
+      <div className="flex items-center gap-2">
+        {project.status && (
+          <span className="rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 text-[11px] font-medium text-accent">
+            {project.status}
+          </span>
+        )}
+        <span className="font-mono text-xs text-muted-foreground">{project.category}</span>
+      </div>
     </div>
     <h3 className="mb-3 text-2xl font-semibold">{project.name}</h3>
     <p className="mb-5 leading-relaxed text-muted-foreground">{project.description}</p>
