@@ -15,7 +15,7 @@ export const profile = {
   about: [
     "I'm a Senior Full Stack .NET Developer from South Cotabato, Philippines, with 10+ years of experience building and maintaining enterprise applications in C#, ASP.NET, ASP.NET Core, SQL Server, REST/SOAP APIs, Angular, React, AWS and Azure. Today I deliver features across Midnight, a multi-tenant commercial print production platform covering estimating, order management, inventory, CRM, purchasing, invoicing and reporting.",
     "I use AI-assisted development every day (Claude Code, Claude AI and GitHub Copilot) for code analysis, debugging, refactoring, SQL authoring and documentation. At work I built a Model Context Protocol (MCP) server and API that exposes fulfillment workflows to AI agents, and on my own I built one that lets Claude answer stock and sales questions from my inventory system. I'm at home troubleshooting complex application and database issues, query performance, third-party integrations and data migrations, within structured development, QA and release workflows.",
-    "On my own time I build full-stack side projects: React, TypeScript, Node.js and MongoDB apps with real-time multiplayer and installable PWAs, a React Native learning game for kids, an OAuth 2.0 / OpenID Connect identity provider on ASP.NET Core 10, and MCP servers for AI agents. You'll find them below.",
+    "On my own time I build full-stack side projects: React, TypeScript, Node.js and MongoDB apps with real-time multiplayer and installable PWAs, React Native mobile games, an OAuth 2.0 / OpenID Connect identity provider on ASP.NET Core 10, and MCP servers for AI agents. You'll find them below.",
     "Outside of code: basketball, the outdoors and video games.",
   ],
   location: "Norala, South Cotabato, Philippines",
@@ -36,7 +36,7 @@ export const socials = [
 export const stats = [
   { value: "15+", label: "Projects built" },
   { value: "500+", label: "Commits since 2025" },
-  { value: "8", label: "Live deployments" },
+  { value: "9", label: "Live deployments" },
   { value: "10+", label: "Years experience" },
 ];
 
@@ -271,10 +271,10 @@ export const projects: Project[] = [
       "A single-store e-commerce platform for managing online shopping, product inventory, customer orders and payments, with an admin dashboard for managing store operations.",
     highlights: [
       "Product catalog with size, color and custom variants, SKU-level inventory tracking",
-      "Shopping cart, wishlist and checkout with COD and GCash/Maya via PayMongo",
+      "Shopping cart, wishlist and one-page checkout with COD and GCash/Maya via PayMongo",
       "Admin management for products, orders, inventory, vouchers and customer reviews",
       "Manual shipping fee configuration and admin-managed order fulfillment",
-      "Installable PWA with offline page, light/dark themes and responsive storefront & admin",
+      "Redesigned, accessible storefront with light/dark themes; installable PWA with test accounts to try it",
     ],
     technologies: ["React", "React Query", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Zod", "PayMongo", "Nodemailer", "PWA", "Vitest", "Supertest", "GitHub Actions"],
     githubUrl: "https://github.com/arieljordz/e-commerce-app",
@@ -300,6 +300,23 @@ export const projects: Project[] = [
     liveUrl: "https://speed-racer-app.onrender.com",
   },
   {
+    name: "Air Striker",
+    year: "2026",
+    category: "Full-Stack",
+    featured: true,
+    description:
+      "A 3D dogfight for up to 8 players that runs in the browser on computers and phones, with bots filling the empty places.",
+    highlights: [
+      "Four places to fight over, solo or in 4 v 4 teams, plus practice rounds against bots with three skill levels",
+      "Private rooms with invite links, matchmaking, and a bot that holds your seat while you reconnect",
+      "Server-authoritative netcode over binary WebSockets with client prediction and lag compensation",
+      "Server-recorded high scores, automatic graphics quality, and mouse, keyboard and touch controls",
+    ],
+    technologies: ["TypeScript", "Three.js", "Vite", "Node.js", "WebSockets", "PostgreSQL", "Vitest"],
+    githubUrl: "https://github.com/arieljordz/air-striker-app",
+    liveUrl: "https://air-striker-app.onrender.com/",
+  },
+  {
     name: "Gym Membership System",
     year: "2026",
     category: "Full-Stack",
@@ -307,10 +324,11 @@ export const projects: Project[] = [
     description:
       "A gym membership platform with member self-service, front-desk operations and live QR-based entry, installable as an offline-capable app.",
     highlights: [
-      "Plans, promotions, renewals and membership freezes with proof-of-payment approval",
+      "Plans, promotions, renewals and membership freezes with guided payment and proof-of-payment approval",
       "Live QR passes or check-in by name, with real-time occupancy and attendance insights",
       "Front-desk sales with receipts, email verification and scheduled expiry notifications",
       "Dashboard analytics plus PDF & Excel reports; hardened auth, tests and CI",
+      "Redesigned UI with light/dark themes, phone navigation and test accounts to try it",
     ],
     technologies: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "Chart.js", "Bootstrap", "Cloudinary", "PDFKit", "ExcelJS", "node-cron", "PWA", "GitHub Actions"],
     githubUrl: "https://github.com/arieljordz/gym-membership-system",
@@ -323,14 +341,15 @@ export const projects: Project[] = [
     category: "Full-Stack",
     featured: true,
     description:
-      "A rebuilt, TypeScript-first visitor and appointment system for multi-site front desks, with a hardened API and a responsive dashboard.",
+      "A rebuilt, TypeScript-first visitor and appointment system for multi-site front desks, with a hardened API and a responsive dashboard — installable as a PWA.",
     highlights: [
       "Appointment booking with host approval, QR codes and email confirmations",
-      "Front desk check-in/out, walk-ins, on-site list and printable badges",
+      "Front desk check-in/out, walk-ins, on-site list and printable badges, with safeguards against double check-ins",
       "Multi-site with per-site time zones, role-based invites and password reset",
-      "Dashboard, visit history and CSV reports; API tested with Vitest and Supertest",
+      "Dashboard, visit history and CSV reports; OpenAPI docs checked against the real routes in tests",
+      "Redesigned UI with per-role phone navigation and test accounts to try it",
     ],
-    technologies: ["React", "TypeScript", "Express", "MongoDB", "Tailwind CSS", "shadcn/ui", "React Query", "Zod", "Resend", "Vitest", "Supertest"],
+    technologies: ["React", "TypeScript", "Express", "MongoDB", "Tailwind CSS", "shadcn/ui", "React Query", "Zod", "OpenAPI", "Resend", "PWA", "Vitest", "Supertest"],
     githubUrl: "https://github.com/arieljordz/visitor-management-pro",
     // liveUrl: "https://visitor-management-pro.vercel.app/",
     liveUrl: "https://visitor-management-pro-app.onrender.com/",
@@ -369,20 +388,23 @@ export const projects: Project[] = [
     liveUrl: "https://e-learning-app-4rc8.onrender.com/",
   },
   {
-    name: "YouTube Queue App",
+    name: "Play Queue Up",
     year: "2025 — 2026",
     category: "Full-Stack",
     description:
-      "A shared video queue for parties and groups — guests join a room by QR code and add songs while one screen plays them in order.",
+      "A shared YouTube queue for parties and groups, rebuilt in TypeScript — people join a room by QR code, add videos from their phones and play them on one screen.",
     highlights: [
-      "Rooms with drag-and-drop queue, favorites and remote control from any phone",
-      "YouTube playlist imports into a fast, searchable library cached in IndexedDB",
-      "Installable PWA with embedded player, lock-screen controls and playback resume",
+      "PIN-protected rooms with a live queue the server keeps in sync on every device",
+      "Drag-and-drop ordering with undo, plus an optional mode that alternates turns between devices",
+      "YouTube search, playlist imports, karaoke and lyrics shortcuts, and a saved library per room",
+      "Admin page for rooms, library and YouTube usage; installable PWA with light/dark themes",
     ],
-    technologies: ["React", "Node.js", "Express", "MongoDB", "Bootstrap", "YouTube API", "IndexedDB", "PWA"],
-    githubUrl: "https://github.com/arieljordz/yt-queue-app",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Zustand", "React Query", "Node.js", "Express", "Socket.io", "MongoDB", "Zod", "YouTube API", "PWA", "Vitest"],
+    // githubUrl: "https://github.com/arieljordz/yt-queue-app",
+    githubUrl: "https://github.com/arieljordz/play-queue-up-app",
     // liveUrl: "https://youtube-queueing-app.vercel.app/",
-    liveUrl: "https://yt-queue-app-zrvc.onrender.com/",
+    // liveUrl: "https://yt-queue-app-zrvc.onrender.com/",
+    liveUrl: "https://play-queue-up.onrender.com/",
   },
   {
     name: "BrainQuest Kids",
@@ -393,13 +415,30 @@ export const projects: Project[] = [
     description:
       "An educational adventure RPG for children aged 6–12, where kids complete lessons and quests to relight the Knowledge Crystals of the Realm of Lumina.",
     highlights: [
-      "Five worlds covering math, English, science, geography & history and life skills, with paths for grades 1–6",
+      "Five illustrated worlds covering math, English, science, geography & history and life skills, with paths for grades 1–6",
       "Multiple-choice, drag-and-drop, matching and typing activities with XP, coins, badges and a character shop",
       "Plays offline with progress saved on the phone; no accounts, only anonymous results are sent",
       "Owner dashboard to edit questions, worlds, quests and badges and publish them to phones without an app update",
     ],
     technologies: ["React Native", "Expo", "Expo Router", "Zustand", "SQLite", "Reanimated", "Node.js", "Express", "MongoDB", "Zod", "Jest", "Supertest"],
     githubUrl: "https://github.com/arieljordz/brain-quest-kids-app",
+  },
+  {
+    name: "Kingdom Guardians",
+    year: "2026",
+    category: "Mobile",
+    featured: true,
+    status: "In development",
+    description:
+      "A fantasy tower defense game for Android and iOS, fully offline — build towers, lead a hero and hold the road against goblins, trolls and dragons.",
+    highlights: [
+      "20 campaign levels across four worlds, plus an endless mode with generated waves and saved records",
+      "Four upgradeable tower types with targeting modes, and a hero with abilities that can cancel boss attacks",
+      "Pure TypeScript simulation engine with a fixed timestep, drawn with React Native Skia",
+      "Progress saved in SQLite with migrations; level balance checked by bots in automated tests",
+    ],
+    technologies: ["React Native", "Expo", "TypeScript", "Skia", "Reanimated", "Zustand", "SQLite", "Zod", "Jest"],
+    githubUrl: "https://github.com/arieljordz/kingdom-guardians-mobile-app",
   },
   {
     name: "Race Game",
